@@ -1,0 +1,19 @@
+.summary-card {
+  background-color: #161b22;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.summary-card h2 {
+  color: #58a6ff;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.summary-card p {
+  margin: 6px 0;
+  color: #e6edf3;
+  font-size: 0.95rem;
+}
